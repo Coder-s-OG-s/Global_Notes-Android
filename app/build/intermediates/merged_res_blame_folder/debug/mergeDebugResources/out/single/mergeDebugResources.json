@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "com.globalnotes.app-debug-57:/layout_fragment_note_editor.xml.flat",
+        "source": "com.globalnotes.app-main-59:/layout/fragment_note_editor.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/layout_activity_main.xml.flat",
+        "source": "com.globalnotes.app-main-59:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.globalnotes.app-main-59:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/layout_item_note_card.xml.flat",
+        "source": "com.globalnotes.app-main-59:/layout/item_note_card.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.globalnotes.app-main-59:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/layout_fragment_search.xml.flat",
+        "source": "com.globalnotes.app-main-59:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/layout_fragment_splash.xml.flat",
+        "source": "com.globalnotes.app-main-59:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/layout_fragment_home.xml.flat",
+        "source": "com.globalnotes.app-main-59:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/navigation_nav_graph.xml.flat",
+        "source": "com.globalnotes.app-main-59:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/mipmap_ic_launcher.xml.flat",
+        "source": "com.globalnotes.app-main-59:/mipmap/ic_launcher.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.globalnotes.app-main-59:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.globalnotes.app-main-59:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/layout_fragment_sign_up.xml.flat",
+        "source": "com.globalnotes.app-main-59:/layout/fragment_sign_up.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/layout_fragment_settings.xml.flat",
+        "source": "com.globalnotes.app-main-59:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/xml_backup_rules.xml.flat",
+        "source": "com.globalnotes.app-main-59:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/layout_fragment_folder.xml.flat",
+        "source": "com.globalnotes.app-main-59:/layout/fragment_folder.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/layout_fragment_login.xml.flat",
+        "source": "com.globalnotes.app-main-59:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.globalnotes.app-main-59:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/mipmap_ic_launcher_round.xml.flat",
+        "source": "com.globalnotes.app-main-59:/mipmap/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.globalnotes.app-debug-57:/xml_data_extraction_rules.xml.flat",
+        "source": "com.globalnotes.app-main-59:/xml/data_extraction_rules.xml"
+    }
+]

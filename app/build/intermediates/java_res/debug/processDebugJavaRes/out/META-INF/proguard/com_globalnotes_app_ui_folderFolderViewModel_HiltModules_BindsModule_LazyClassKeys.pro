@@ -1,0 +1,5 @@
+-keep,allowobfuscation,allowshrinking class com.globalnotes.app.ui.auth.AuthViewModel
+-keep,allowobfuscation,allowshrinking class com.globalnotes.app.ui.auth.AuthViewModel
+-keep,allowobfuscation,allowshrinking class com.globalnotes.app.ui.editor.NoteEditorViewModel
+-keep,allowobfuscation,allowshrinking class com.globalnotes.app.ui.editor.NoteEditorViewModel
+-keep,allowobfuscation,allowshrinking class com.globalnotes.app.ui.folder.FolderViewModel

@@ -1,0 +1,2 @@
+-keep,allowobfuscation,allowshrinking class com.globalnotes.app.ui.auth.AuthViewModel
+-keep,allowobfuscation,allowshrinking class com.globalnotes.app.ui.auth.AuthViewModel

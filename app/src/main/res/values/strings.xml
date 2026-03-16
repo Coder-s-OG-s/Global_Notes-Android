@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Global Notes</string>
+    <string name="title_home">Notes</string>
+    <string name="title_search">Search</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_login">Login</string>
+    <string name="title_sign_up">Sign Up</string>
+    <string name="title_folders">Folders</string>
+    <string name="title_note_editor">Edit Note</string>
+</resources>
